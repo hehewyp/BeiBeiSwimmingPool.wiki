@@ -9,4 +9,4 @@ It’s Xiangshan city’s chain swimming pool.We provide a clean and safe enviro
 
 #Any problem?
 
-if you find app bug or advice,please contact us 1816616256@qq.com
+if you find app bug or advice,please contact us 1816616252@qq.com
